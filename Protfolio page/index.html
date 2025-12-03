@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Babar Nayyar | Creative Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- 3D Background -->
+    <div id="threejs-container"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">BN.</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content" data-aos="fade-up">
+                <p class="subtitle">Hello, I'm</p>
+                <h1>Babar Nayyar</h1>
+                <h2 class="typing-text">Frontend Developer </h2>
+                <p class="description">Crafting immersive web experiences with modern technologies and creative design.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn primary">View Work</a>
+                    <a href="#contact" class="btn secondary">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="about" data-aos="fade-up">
+            <div class="about-content">
+                <div class="about-image-container">
+                    <img src="profile.jpg" alt="Babar Nayyar" class="profile-img">
+                    <div class="blob"></div>
+                </div>
+                <div class="about-text">
+                    <h2>About Me</h2>
+                    <p>I'm a passionate frontend developer specializing in building exceptional digital experiences. With a strong foundation in <strong>HTML, CSS, and JavaScript</strong>, and expertise in frameworks like <strong>React</strong>, I bridge the gap between design and engineering.</p>
+                    <p>I love experimenting with 3D web elements using Three.js to bring websites to life. My goal is to create user-friendly interfaces that are not only functional but also visually stunning.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="skills" data-aos="fade-up">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS3</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-react"></i>
+                    <h3>React</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Responsive</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-cube"></i>
+                    <h3>Three.js</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="projects" data-aos="fade-up">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-front">
+                            <i class="fas fa-shopping-bag project-icon"></i>
+                            <h3>E-Commerce Site</h3>
+                            <p>Immersive shopping experience with 3D product visualizations.</p>
+                        </div>
+                        <div class="project-back">
+                            <h3>Tech Stack</h3>
+                            <p>React, Node.js, Three.js</p>
+                            <a href="#" class="btn-small">View Demo <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-front">
+                            <i class="fas fa-laptop-code project-icon"></i>
+                            <h3>Portfolio Website</h3>
+                            <p>My personal digital playground showcasing my work and skills.</p>
+                        </div>
+                        <div class="project-back">
+                            <h3>Tech Stack</h3>
+                            <p>HTML, CSS, JS, WebGL</p>
+                            <a href="#" class="btn-small">View Code <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-front">
+                            <i class="fas fa-chart-pie project-icon"></i>
+                            <h3>Game Dashboard</h3>
+                            <p>Real-time analytics dashboard for gaming metrics.</p>
+                        </div>
+                        <div class="project-back">
+                            <h3>Tech Stack</h3>
+                            <p>Vue.js, D3.js, WebGL</p>
+                            <a href="#" class="btn-small">View Live <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="contact" data-aos="fade-up">
+            <h2>Get In Touch</h2>
+            <p>Have a project in mind or just want to say hi? I'd love to hear from you.</p>
+            <div class="contact-links">
+                <a href="mailto:babarnayyar14@gmail.com" class="contact-btn">
+                    <i class="fas fa-envelope"></i> babarnayyar14@gmail.com
+                </a>
+                <a href="tel:+923004578364" class="contact-btn">
+                    <i class="fas fa-phone"></i> +92 300 4578364
+                </a>
+                <a href="https://www.linkedin.com/in/babar-nayyar-0b9908322" target="_blank" class="contact-btn">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Babar Nayyar. All rights reserved.</p>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+    </footer>
+
+    <!-- Three.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
